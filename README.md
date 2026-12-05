@@ -1,0 +1,2 @@
+# scipy_curve_fitter
+scipyを使用して、データに任意の関数をフィッティングするプログラム
